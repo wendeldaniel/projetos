@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formu</title>
+</head>
+<body>
+    <section id="entrada">
+     <form action="#"method="get">
+<label for="fnum">valor final</label>
+<input type="text" name="texto" id="fnom" placeholder="Digite um texto">
+<input type="submit" value="capturar" formaction="javascript:capturar ()">
+     </form>
+    </section>
+    <section id="saida">
+        <p>Preencha os dados acima e aperte o botão</p>
+    </section>
+
+<script>
+function capturar(){
+    let saida = document.getElementById(`saida`)
+    let nome = document.getElementById(`fnom`).value;
+    saida.innerHTML = `$(nome)`;
+}
+
+
+</script>
+</body>
+</html>
