@@ -1,0 +1,38 @@
+.noto-sans-uniquifier {
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+body{
+    background-color:  #4801FF;
+    font-family: Arial, sans-serif;
+}
+h1{
+    color: black;
+    position: fixed;
+    bottom: 50px;
+    left: 10px;
+     font-family: "Noto Sans", sans-serif;
+}
+
+.nome{
+    font-size: 40px;
+    color: white;
+    transition: color 0.3s;
+    
+}
+.sobrenome{
+    font-size: 40px;
+    color: white;
+    transition: color 0.3s;
+}
+.nome:hover{
+    color: darkblue;
+    border: white;
+}
+.sobrenome:hover{
+    color: darkblue;
+}
